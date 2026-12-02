@@ -1,0 +1,11 @@
+# data and models are downloaded by the notebook, never committed
+mvtec_ad/
+*.tar.xz
+gpt2_ft/
+logs/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.safetensors
+*.zip
+.env
