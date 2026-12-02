@@ -1,0 +1,13 @@
+transformers
+datasets
+diffusers
+accelerate
+gradio
+scikit-learn
+seaborn
+matplotlib
+numpy
+pillow
+tensorflow
+torch
+kagglehub
